@@ -1,7 +1,7 @@
 ### Current philosophy
 
-Torture is effective because life made you say things you would never say.
-So don't believe yourself when you compromise on what's best for you.
+Torture is effective because life made you say things you would never say,
+so don't believe yourself when you compromise on what's best for you.
 
 <br>
 
