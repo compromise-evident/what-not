@@ -18,7 +18,6 @@ Default input: prints primes 6481411328317067 or 9570146320968661 */
 #include <gmp.h>
 #include <iostream>
 #include <string>
-
 int main()
 {	std::ofstream out_stream;
 	std::string divisor;
