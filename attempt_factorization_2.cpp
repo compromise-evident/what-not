@@ -9,7 +9,7 @@ Hit F9 once. F5 to run.
 
 Attempt factorization via Pollard's rho. Outputs a random found factor.
 Currently factors an RSA-style 32-digit semiprime in 10 seconds. This is
-useful when bad "semiprimes" are divisible by a third smaller prime.
+useful when bad RSA numbers are divisible by a third smaller prime.
 Default input: prints primes 6481411328317067 or 9570146320968661 */
 
 #include <cstdlib>
@@ -26,7 +26,6 @@ int main()
 	mpz_t     n, g, x, y, ys, c, m, q, tmp, diff;
 	mpz_inits(n, g, x, y, ys, c, m, q, tmp, diff, NULL);
 	mpz_set_str(n, input, 10);
-	
 	gmp_randstate_t rng;
 	gmp_randinit_default(rng);
 	gmp_randseed_ui(rng, static_cast<unsigned long long>(std::time(NULL)));
@@ -36,24 +35,15 @@ int main()
 	for(;;)
 	{	mpz_urandomm(c, rng, n);
 		if(mpz_cmp_ui(c, 1) <= 0) {mpz_set_ui(c, 1);}
-		
 		mpz_urandomm(y, rng, n);
 		mpz_set_ui(m, batch_size);
 		mpz_set_ui(g, 1);
 		mpz_set_ui(q, 1);
 		mpz_set_ui(tmp, 1);
 		
-		unsigned long long r = 1;
-		unsigned long long k = 0;
-		
-		for(; mpz_cmp_ui(g, 1) == 0;)
+		for(unsigned long long r = 1, k = 0; mpz_cmp_ui(g, 1) == 0;)
 		{	mpz_set(x, y);
-			for(unsigned long long a = 0; a < r; a++)
-			{	//y = (y * y + c) % n
-				mpz_mul(y, y, y);
-				mpz_add(y, y, c);
-				mpz_mod(y, y, n);
-			}
+			for(unsigned long long a = 0; a < r; a++) {mpz_mul(y, y, y); mpz_add(y, y, c); mpz_mod(y, y, n);} //y = (y * y + c) % n
 			
 			for(k = 0; k < r && mpz_cmp_ui(g, 1) == 0;)
 			{	mpz_set(ys, y);
@@ -61,22 +51,12 @@ int main()
 				if(step > batch_size) {step = batch_size;}
 				
 				for(unsigned long long a = 0; a < step; a++)
-				{	//y = (y * y + c) % n
-					mpz_mul(y, y, y);
-					mpz_add(y, y, c);
-					mpz_mod(y, y, n);
-					
-					//diff = |x - y|
-					mpz_sub(diff, x, y);
-					mpz_abs(diff, diff);
-					
-					//q = (q * diff) % n
-					mpz_mul(q, q, diff);
-					mpz_mod(q, q, n);
+				{	mpz_mul(y, y, y); mpz_add(y, y, c); mpz_mod(y, y, n); //y = (y * y + c) % n
+					mpz_sub(diff, x, y); mpz_abs(diff, diff); //diff = |x - y|
+					mpz_mul(q, q, diff); mpz_mod(q, q, n); //q = (q * diff) % n
 				}
 				
-				mpz_gcd(g, q, n);
-				k += step;
+				mpz_gcd(g, q, n); k += step;
 			}
 			
 			r <<= 1;
@@ -85,21 +65,13 @@ int main()
 		if(mpz_cmp(g, n) == 0)
 		{	mpz_set_ui(g, 1);
 			for(; mpz_cmp_ui(g, 1) == 0;)
-			{	//ys = (ys * ys + c) % n
-				mpz_mul(ys, ys, ys);
-				mpz_add(ys, ys, c);
-				mpz_mod(ys, ys, n);
-				
-				mpz_sub(diff, x, ys);
-				mpz_abs(diff, diff);
-				mpz_gcd(g, diff, n);
+			{	mpz_mul(ys, ys, ys); mpz_add(ys, ys, c); mpz_mod(ys, ys, n); //ys = (ys * ys + c) % n
+				mpz_sub(diff, x, ys); mpz_abs(diff, diff); mpz_gcd(g, diff, n);
 			}
 		}
 		
 		if(mpz_cmp_ui(g, 1) > 0 && mpz_cmp(g, n) < 0)
-		{	char* str_g = mpz_get_str(NULL, 10, g);
-			divisor = str_g;
-			std::free(str_g);
+		{	char div[100001]; mpz_get_str(div, 10, g); divisor = div;
 			break;
 		}
 	}
