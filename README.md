@@ -17,7 +17,6 @@
 * The comments contain **Useful stuff** - do file & folder operations without system() for example.
 * The comments contain **Useful Linux tools** - discover vital tools and how to use them now and in C++.
 * The comments contain **Laptop setup** - a place to keep your laptop setup info.
-* The comments contain **Programming style** - a place to keep your programming style info.
 
 <br>
 
