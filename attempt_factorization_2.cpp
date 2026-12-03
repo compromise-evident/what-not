@@ -22,6 +22,12 @@ int main()
 {	std::ofstream out_stream;
 	std::string divisor;
 	
+	//Exits if input is prime.
+	mpz_t temp; mpz_init(temp); mpz_set_str(temp, input, 10);
+	int primality = mpz_probab_prime_p(temp, 25);
+	if(primality == false) {                                   }
+	else                   {std::cout << "prime\n\n"; return 0;}
+	
 	//Prepares.
 	mpz_t     n, g, x, y, ys, c, m, q, tmp, diff;
 	mpz_inits(n, g, x, y, ys, c, m, q, tmp, diff, NULL);
