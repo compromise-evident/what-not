@@ -72,3 +72,109 @@ They're identical. What I do to 1, I do to the other. See, if I had only 1,
 and it dies, then I have none. But I have 2. Now if 1 dies, I still have 1,
 rather than none. And I save stuff in folders with names like 2026_06_25
 so that the folders will be sorted correctly.
+
+<br>
+
+### Closer look at 18-digit semiprime
+
+```text
+                                         791642779   =   p
+                            ×            260517613   =   q
+                            ----------------------
+                                        2374928337   =   p × 3 × 1
+                                        7916427790   =   p × 1 × 10
+                                      474985667400   =   p × 6 × 100
+                                     5541499453000   =   p × 7 × 1000
+                                     7916427790000   =   p × 1 × 10000
+                                   395821389500000   =   p × 5 × 100000
+                                   000000000000000   =   p × 0 × 1000000
+                                 47498566740000000   =   p × 6 × 10000000
+                            +   158328555800000000   =   p × 2 × 100000000
+                            ----------------------
+                                206236887133766527   =   p × q (the only known)
+```
+
+<br>
+
+### The case for factorization through combinatorial correctness
+
+<p align="center">
+  <img src="docs/combinatorial_correctness.png">
+</p>
+
+A quote by mathematician Leila Schneps
+on Grothendieck's example of Galois theory applied to relationships:
+"It's this idea that any simple picture, made of vertices and segments--whatever
+you can draw in this way--that there's a natural connection
+between each and every one of those drawings
+and an actual equation with coefficients
+that are algebraic numbers--and this is so weird."
+
+<br>
+
+### The case for factorization through inferential database compromise
+
+<p align="center">
+  <img src="docs/database_compromise_through_inference.png">
+</p>
+
+Dog owners are split by 2 categories of income.
+Dog owners earning 200k don't play music,
+therefore your target makes 200k--a detail meant to sit
+confidential on the compiling server.
+This is database compromise through inference.
+
+Suppose you discover that some target of yours participated
+in this particular study. So far, you know they own a dog
+and don't play music, but you wish to know how much money they're making.
+In this example, you compromised the database and got what you wanted to know,
+by asking only 5 questions. This is possible even if
+the numbers are imperfect where you must then infer from
+quite a few new questions to ensure perfect sums.
+And there are heavily-researched, applied (US army,)
+and theoretical formulas which determine compromise for n questions,
+however, by insignificantly fudging results, compromise can be made nearly impossible, while the study remains useful.
+
+The point is, you can extend this attack and try extracting
+what emerges from any other database such as a range of primes
+who failed to factor 1 or more semiprimes.
+Might 1 tested prime cluster say something about another untested?
+
+<br>
+
+### Semiprimes have perfect-secrecy-like nature
+
+Play with [semiprimes_have_perfect-secrecy-like_nature.cpp](https://github.com/compromise-evident/what-not/blob/main/semiprimes_have_perfect-secrecy-like_nature.cpp)
+as it prints which two numbers multiplied recreate n last digits of your semiprime.
+Increase the number of semiprime digits you want recreated. Listed p*q
+are the plausible ending digits of the factors.
+
+<p align="center">
+  <img src="docs/terminal.png">
+</p>
+
+<br>
+
+### Physical semiprime factorization
+
+String length = pq. If string end is at B, and if A & B are integer-apart, then p = distance A to B, q = segment quantity.
+
+<p align="center">
+  <img src="docs/string_folding.png">
+</p>
+
+<br>
+
+### Semiprimes appear only twice in their curve
+
+<p align="center">
+  <img src="docs/the_curve.png">
+</p>
+
+<br>
+
+### Generate semiprimes and take a look
+
+https://github.com/compromise-evident/WhatNot/blob/main/semiprime_training-data.cpp
+
+https://github.com/compromise-evident/WhatNot/blob/main/prime_training-data.cpp
