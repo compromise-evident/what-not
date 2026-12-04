@@ -157,7 +157,7 @@ are the plausible ending digits of the factors.
 
 ### Physical semiprime factorization
 
-String length = pq. If string end is at B, and if A & B are integer-apart, then p = distance A to B, q = segment quantity.
+pq = string length. If string end is at B, and if A & B are integer-apart, then p = distance A to B, q = segment quantity.
 
 <p align="center">
   <img src="docs/string_folding.png">
