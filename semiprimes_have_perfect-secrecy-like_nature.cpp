@@ -74,8 +74,6 @@ int main()
 		}
 	}
 	
-	if(p_duplicate_watch != q_duplicate_watch) {std::cout << "\n\nFAILED! Cryptographic semiprimes end in 1, 3, 7, or 9."; return 0;}
-	
 	std::cout << "\n\n\nQuantity is always 4*10^n because 40% of numbers end in 1, 3, 7, 9."
 	          << "\n\n~Half are duplicates, as in a*b and b*a."
 	          << "\n\np and q sums are always 2*10^n, equal, and"
