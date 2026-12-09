@@ -1,6 +1,6 @@
 //YOUR CONTROLS:
-long long  width = 500; //image  width in pixels
-long long height = 500; //image height in pixels
+unsigned long long  width = 500; //image  width in pixels
+unsigned long long height = 500; //image height in pixels
 
 
 
@@ -42,7 +42,7 @@ Gray  pixel: byte n */
 #include <iostream>
 int main()
 {	std::ofstream out_stream;
-	long long temp;
+	unsigned long long temp;
 	
 	//Header bytes.
 	int bytes[122] =
