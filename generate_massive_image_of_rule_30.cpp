@@ -1,5 +1,6 @@
 //YOUR CONTROLS:
 unsigned long long row_size = 40001; //Image width in pixels, must be odd.
+bool white_on_black_background = false;
 
 
 
@@ -62,8 +63,8 @@ int main()
 	for(unsigned long long a = 0; a < (row_size / 2); a++)
 	{	//Writes row to file.
 		for(unsigned long long b = 0; b < row_size; b++)
-		{	if(row[b] == '0') {out_stream.put(255);}
-			else              {out_stream.put(  0);}
+		{	if(row[b] == '0') {if(white_on_black_background) {out_stream.put(  0);} else {out_stream.put(255);}}
+			else              {if(white_on_black_background) {out_stream.put(255);} else {out_stream.put(  0);}}
 		}
 		
 		//Creates new row.
