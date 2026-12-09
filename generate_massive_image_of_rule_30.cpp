@@ -7,7 +7,7 @@ bool white_on_black_background = false;
 /*Run it: "apt install g++ geany". Open the .cpp in Geany. Hit F9 once. F5 to run.
 
 IMPORTANT: open the image with GIMP.
-Image header: 122 bytes, no footer.
+Image: 122-byte header, 1 byte per pixel, no footer.
 
 Rule 30:
 
