@@ -1,14 +1,12 @@
 //YOUR CONTROLS:
-unsigned long long row_size = 1001; //This is the IMAGE WIDTH IN PIXELS, must be odd.
+unsigned long long row_size = 40001; //Image width in pixels, must be odd.
 
 
 
 /*Run it: "apt install g++ geany". Open the .cpp in Geany. Hit F9 once. F5 to run.
 
-NOTE: your image viewer will crap out, so the default is a low 1001.
-To test it: generated a small image by setting row_size to 15,
-then open the image with GIMP, because GIMP will display correctly.
-The image header is 122 bytes, and there is no footer.
+IMPORTANT: open the image with GIMP.
+Image header: 122 bytes, no footer.
 
 Rule 30:
 
