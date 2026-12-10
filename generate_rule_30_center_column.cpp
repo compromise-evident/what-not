@@ -25,14 +25,14 @@ int main()
 	unsigned long long width = (steps * 2) + 3;
 	std::string row; row.resize(width); for(unsigned long long a = 0; a < width; a++) {row[a] = '0';} row[width / 2] = '1';
 	
-	//Writes row to file.
+	//Writes cell to file.
 	std::string file_name = std::to_string(steps) + "_steps";
-	out_stream.open(file_name); if(!out_stream) {std::cout << "\nCan't open file for writing. (Writes row to file).\n"; return 1;}
+	out_stream.open(file_name); if(!out_stream) {std::cout << "\nCan't open file for writing. (Writes cell to file).\n"; return 1;}
 	out_stream << row[width / 2] << "\n";
 	out_stream.close();
 	
 	//Begins.
-	out_stream.open(file_name, std::ios::app); if(!out_stream) {std::cout << "\nCan't open file for writing. (Writes row to file).\n"; return 1;}
+	out_stream.open(file_name, std::ios::app); if(!out_stream) {std::cout << "\nCan't open file for writing. (Begins).\n"; return 1;}
 	for(unsigned long long a = 0; a < steps; a++)
 	{	//Creates new row.
 		std::string previous_row = "0"; previous_row += row; previous_row += "0";
@@ -49,7 +49,7 @@ int main()
 			}
 		}
 		
-		//Writes row to file.
+		//Writes cell to file.
 		out_stream << row[width / 2] << "\n";
 	}
 	out_stream.close();
