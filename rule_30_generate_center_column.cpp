@@ -1,5 +1,5 @@
 //YOUR CONTROLS:
-unsigned long long steps = 10000;
+unsigned long long steps = 5000;
 
 
 
@@ -23,7 +23,7 @@ int main()
 	
 	//Creates first row.
 	unsigned long long width = (steps * 2) + 3;
-	std::string row; row.resize(width); for(unsigned long long a = 0; a < width; a++) {row[a] = '0';} row[width / 2] = '1';
+	std::string row(width, '0'); row[width / 2] = '1';
 	
 	//Writes cell to file.
 	std::string file_name = std::to_string(steps) + "_steps";
@@ -35,10 +35,7 @@ int main()
 	out_stream.open(file_name, std::ios::app); if(!out_stream) {std::cout << "\nCan't open file for writing. (Begins).\n"; return 1;}
 	for(unsigned long long a = 0; a < steps; a++)
 	{	//Creates new row.
-		std::string previous_row = "0"; previous_row += row; previous_row += "0";
-		for(unsigned long long b = 0; b < row.size(); b++) {row[b] = '0';}
-		
-		//Fills new row.
+		std::string previous_row = "0"; previous_row += row; previous_row += '0';
 		for(unsigned long long b = 0; b < row.size(); b++)
 		{	if((previous_row[b + 1] == '0')
 			&& (previous_row[b + 2] == '0')) {row[b] = previous_row[b];}
