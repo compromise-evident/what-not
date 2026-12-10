@@ -1,5 +1,5 @@
 //YOUR CONTROLS:
-unsigned long long steps = 37;
+unsigned long long steps = 5000;
 bool white_on_black_background = false;
 
 
