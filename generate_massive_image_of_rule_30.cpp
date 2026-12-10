@@ -1,5 +1,5 @@
 //YOUR CONTROLS:
-unsigned long long row_size = 40001; //Image width in pixels, must be 5+ and odd.
+unsigned long long steps = 37;
 bool white_on_black_background = false;
 
 
@@ -25,11 +25,9 @@ Rule 30:
 int main()
 {	std::ofstream out_stream;
 	
-	if((row_size < 5) || ((row_size % 2) == 0)) {std::cout << "row_size must be 5+ and odd."; return 0;}
-	
 	//Creates tiff header file.
-	unsigned long long  width = row_size;     //image  width in pixels
-	unsigned long long height = row_size / 2; //image height in pixels
+	unsigned long long  width = (steps * 2) + 3; //image  width in pixels
+	unsigned long long height = (width / 2);     //image height in pixels
 	unsigned long long temp;
 	
 	int bytes[122] =
@@ -53,29 +51,31 @@ int main()
 	temp = height              ; for(int a = 102; a <= 105; a++) {bytes[a] = (temp % 256); temp /= 256;} //Entry 8: load
 	temp =  width * height     ; for(int a = 114; a <= 117; a++) {bytes[a] = (temp % 256); temp /= 256;} //Entry 9: bytes of pixel data
 	
-	std::string file_name = std::to_string((row_size / 2) - 1) + "_steps.tiff";
-	out_stream.open(file_name); if(!out_stream) {std::cout << "\nCan't open file for writing. (1B/pixel).\n"; return 1;}
+	std::string file_name = std::to_string(steps) + "_steps.tiff";
+	out_stream.open(file_name); if(!out_stream) {std::cout << "\nCan't open file for writing. (Creates tiff header file).\n"; return 1;}
 	for(int a = 0; a < 122; a++) {out_stream.put(bytes[a]);}
 	out_stream.close();
 	
 	//Creates first row.
-	std::string row; row.resize(row_size); for(unsigned long long a = 0; a < row_size; a++) {row[a] = '0';} row[row_size / 2] = '1';
+	std::string row; row.resize(width); for(unsigned long long a = 0; a < width; a++) {row[a] = '0';} row[width / 2] = '1';
+	
+	//Writes row to file.
+	out_stream.open(file_name, std::ios::app); if(!out_stream) {std::cout << "\nCan't open file for writing. (Writes row to file).\n"; return 1;}
+	for(unsigned long long b = 0; b < row.size(); b++)
+	{	if(row[b] == '0') {if(white_on_black_background) {out_stream.put(  0);} else {out_stream.put(255);}}
+		else              {if(white_on_black_background) {out_stream.put(255);} else {out_stream.put(  0);}}
+	}
+	out_stream.close();
 	
 	//Begins.
-	out_stream.open(file_name, std::ios::app); if(!out_stream) {std::cout << "\nCan't open file for writing. (Begins).\n"; return 1;}
-	for(unsigned long long a = 0; a < (row_size / 2); a++)
-	{	//Writes row to file.
-		for(unsigned long long b = 0; b < row_size; b++)
-		{	if(row[b] == '0') {if(white_on_black_background) {out_stream.put(  0);} else {out_stream.put(255);}}
-			else              {if(white_on_black_background) {out_stream.put(255);} else {out_stream.put(  0);}}
-		}
-		
-		//Creates new row.
+	out_stream.open(file_name, std::ios::app); if(!out_stream) {std::cout << "\nCan't open file for writing. (Writes row to file).\n"; return 1;}
+	for(unsigned long long a = 0; a < steps; a++)
+	{	//Creates new row.
 		std::string previous_row = "0"; previous_row += row; previous_row += "0";
-		for(unsigned long long b = 0; b < row_size; b++) {row[b] = '0';}
+		for(unsigned long long b = 0; b < row.size(); b++) {row[b] = '0';}
 		
 		//Fills new row.
-		for(unsigned long long b = 0; b < row_size; b++)
+		for(unsigned long long b = 0; b < row.size(); b++)
 		{	if((previous_row[b + 1] == '0')
 			&& (previous_row[b + 2] == '0')) {row[b] = previous_row[b];}
 			
@@ -84,8 +84,14 @@ int main()
 				else                       {row[b] = '0';}
 			}
 		}
+		
+		//Writes row to file.
+		for(unsigned long long b = 0; b < row.size(); b++)
+		{	if(row[b] == '0') {if(white_on_black_background) {out_stream.put(  0);} else {out_stream.put(255);}}
+			else              {if(white_on_black_background) {out_stream.put(255);} else {out_stream.put(  0);}}
+		}
 	}
 	out_stream.close();
 	
-	std::cout << ((row_size / 2) - 1) << " steps generated. Open the image with GIMP.\n\n";
+	std::cout << steps << " steps generated. Open the image with GIMP.\n\n";
 }
