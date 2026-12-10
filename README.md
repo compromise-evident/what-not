@@ -173,15 +173,7 @@ pq = string length. If string end is at B, and if A & B are integer-apart, then 
 
 <br>
 
-### Generate semiprimes and take a look
-
-https://github.com/compromise-evident/WhatNot/blob/main/semiprime_training-data.cpp
-
-https://github.com/compromise-evident/WhatNot/blob/main/prime_training-data.cpp
-
-<br>
-
-### Rule 30
+### Generate rule 30
 
 Set ```steps``` in https://github.com/compromise-evident/what-not/blob/main/generate_massive_image_of_rule_30.cpp
 
