@@ -175,7 +175,7 @@ pq = string length. If string end is at B, and if A & B are integer-apart, then 
 
 ### Generate a rule 30 image of n steps
 
-Set ```steps``` in https://github.com/compromise-evident/what-not/blob/main/generate_massive_image_of_rule_30.cpp
+Set ```steps``` in https://github.com/compromise-evident/what-not/blob/main/rule_30_generate_image.cpp
 
 <p align="center">
   <img src="docs/rule_30.png">
@@ -197,7 +197,7 @@ Rule 30:
 
 ### Generate a rule 30 center column sequence of n steps
 
-Set ```steps``` in https://github.com/compromise-evident/what-not/blob/main/generate_rule_30_center_column.cpp
+Set ```steps``` in https://github.com/compromise-evident/what-not/blob/main/rule_30_generate_center_column.cpp
 
 ```text
 1
@@ -255,3 +255,5 @@ Set ```steps``` in https://github.com/compromise-evident/what-not/blob/main/gene
 .
 .
 ```
+
+Or grab https://github.com/compromise-evident/what-not/blob/main/rule_30_center_column_million_steps.tar.bz2
