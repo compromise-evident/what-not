@@ -1,6 +1,6 @@
 //YOUR CONTROLS:
 unsigned long long steps = 5000;
-bool white_on_black_background = false;
+bool color_swap = false;
 
 
 
@@ -62,8 +62,8 @@ int main()
 	//Writes row to file.
 	out_stream.open(file_name, std::ios::app); if(!out_stream) {std::cout << "\nCan't open file for writing. (Writes row to file).\n"; return 1;}
 	for(unsigned long long b = 0; b < row.size(); b++)
-	{	if(row[b] == '0') {if(white_on_black_background) {out_stream.put(  0);} else {out_stream.put(255);}}
-		else              {if(white_on_black_background) {out_stream.put(255);} else {out_stream.put(  0);}}
+	{	if(row[b] == '0') {if(color_swap) {out_stream.put(  0);} else {out_stream.put(255);}}
+		else              {if(color_swap) {out_stream.put(255);} else {out_stream.put(  0);}}
 	}
 	out_stream.close();
 	
@@ -87,8 +87,8 @@ int main()
 		
 		//Writes row to file.
 		for(unsigned long long b = 0; b < row.size(); b++)
-		{	if(row[b] == '0') {if(white_on_black_background) {out_stream.put(  0);} else {out_stream.put(255);}}
-			else              {if(white_on_black_background) {out_stream.put(255);} else {out_stream.put(  0);}}
+		{	if(row[b] == '0') {if(color_swap) {out_stream.put(  0);} else {out_stream.put(255);}}
+			else              {if(color_swap) {out_stream.put(255);} else {out_stream.put(  0);}}
 		}
 	}
 	out_stream.close();
