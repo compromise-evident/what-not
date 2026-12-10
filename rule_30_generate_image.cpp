@@ -90,8 +90,11 @@ int main()
 		{	if(row[b] == '0') {if(color_swap) {out_stream.put(  0);} else {out_stream.put(255);}}
 			else              {if(color_swap) {out_stream.put(255);} else {out_stream.put(  0);}}
 		}
+		
+		//Keeps you posted.
+		std::cout << "step " << (a + 1) << " of " << steps << "\n";
 	}
 	out_stream.close();
 	
-	std::cout << steps << " steps generated. Open the image with GIMP.\n\n";
+	std::cout << "\n\nOpen the image with GIMP.\n\n";
 }

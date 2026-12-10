@@ -51,8 +51,9 @@ int main()
 		
 		//Writes cell to file.
 		out_stream << row[width / 2] << "\n";
+		
+		//Keeps you posted.
+		std::cout << "step " << (a + 1) << " of " << steps << "\n";
 	}
 	out_stream.close();
-	
-	std::cout << steps << " steps generated.\n\n";
 }
