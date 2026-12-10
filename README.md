@@ -181,6 +181,18 @@ Set ```steps``` in https://github.com/compromise-evident/what-not/blob/main/gene
   <img src="docs/rule_30.png">
 </p>
 
+```text
+Rule 30:
+
+1. Start with a row like: "00000100000" where 0 = white and 1 = black.
+2. Create new row: look at each cell from previous row, left-to-right.
+   If the old cell and its right cell = white, then new cell = old cell's left cell.
+   Else, new cell = opposite of old cell's left cell.
+   (You can prepend a 0 to the beginning and end of that
+   previous row to avoid looking at cells that don't exist.)
+   Repeat step 2.
+```
+
 <br>
 
 ### Generate a rule 30 center column sequence of n steps
