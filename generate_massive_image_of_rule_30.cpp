@@ -1,5 +1,5 @@
 //YOUR CONTROLS:
-unsigned long long row_size = 40001; //Image width in pixels, must be odd.
+unsigned long long row_size = 40001; //Image width in pixels, must be 5+ and odd.
 bool white_on_black_background = false;
 
 
@@ -24,6 +24,8 @@ Rule 30:
 #include <string>
 int main()
 {	std::ofstream out_stream;
+	
+	if((row_size < 5) || ((row_size % 2) == 0)) {std::cout << "row_size must be 5+ and odd."; return 0;}
 	
 	//Creates tiff header file.
 	unsigned long long  width = row_size;     //image  width in pixels
@@ -51,7 +53,8 @@ int main()
 	temp = height              ; for(int a = 102; a <= 105; a++) {bytes[a] = (temp % 256); temp /= 256;} //Entry 8: load
 	temp =  width * height     ; for(int a = 114; a <= 117; a++) {bytes[a] = (temp % 256); temp /= 256;} //Entry 9: bytes of pixel data
 	
-	out_stream.open("image.tiff"); if(!out_stream) {std::cout << "\nCan't open file for writing. (1B/pixel).\n"; return 1;}
+	std::string file_name = std::to_string((row_size / 2) - 1) + "_steps.tiff";
+	out_stream.open(file_name); if(!out_stream) {std::cout << "\nCan't open file for writing. (1B/pixel).\n"; return 1;}
 	for(int a = 0; a < 122; a++) {out_stream.put(bytes[a]);}
 	out_stream.close();
 	
@@ -59,7 +62,7 @@ int main()
 	std::string row; row.resize(row_size); for(unsigned long long a = 0; a < row_size; a++) {row[a] = '0';} row[row_size / 2] = '1';
 	
 	//Begins.
-	out_stream.open("image.tiff", std::ios::app); if(!out_stream) {std::cout << "\nCan't open file for writing. (Begins).\n"; return 1;}
+	out_stream.open(file_name, std::ios::app); if(!out_stream) {std::cout << "\nCan't open file for writing. (Begins).\n"; return 1;}
 	for(unsigned long long a = 0; a < (row_size / 2); a++)
 	{	//Writes row to file.
 		for(unsigned long long b = 0; b < row_size; b++)
@@ -83,4 +86,6 @@ int main()
 		}
 	}
 	out_stream.close();
+	
+	std::cout << ((row_size / 2) - 1) << " steps generated. Open the image with GIMP.\n\n";
 }
