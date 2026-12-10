@@ -178,3 +178,13 @@ pq = string length. If string end is at B, and if A & B are integer-apart, then 
 https://github.com/compromise-evident/WhatNot/blob/main/semiprime_training-data.cpp
 
 https://github.com/compromise-evident/WhatNot/blob/main/prime_training-data.cpp
+
+<br>
+
+### Rule 30
+
+Set ```steps``` in https://github.com/compromise-evident/what-not/blob/main/generate_massive_image_of_rule_30.cpp
+
+<p align="center">
+  <img src="docs/rule_30.png">
+</p>
