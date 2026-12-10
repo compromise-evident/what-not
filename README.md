@@ -173,7 +173,7 @@ pq = string length. If string end is at B, and if A & B are integer-apart, then 
 
 <br>
 
-### Generate rule 30
+### Generate a rule 30 image with n steps
 
 Set ```steps``` in https://github.com/compromise-evident/what-not/blob/main/generate_massive_image_of_rule_30.cpp
 
