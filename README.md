@@ -177,10 +177,6 @@ pq = string length. If string end is at B, and if A & B are integer-apart, then 
 
 Set ```steps``` in https://github.com/compromise-evident/what-not/blob/main/rule_30_generate_image.cpp
 
-<p align="center">
-  <img src="docs/1000_steps.tiff">
-</p>
-
 Open the image with GIMP (122-byte header, 1 byte per pixel, no footer).
 
 ```text

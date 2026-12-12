@@ -93,5 +93,5 @@ int main()
 	}
 	out_stream.close();
 	
-	std::cout << "\n\nOpen the image with GIMP.\n\n";
+	std::cout << "\n\nOpen the image with GIMP (122-byte header, 1 byte per pixel, no footer).\n\n";
 }
