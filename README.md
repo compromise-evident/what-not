@@ -255,3 +255,22 @@ Set ```steps``` in https://github.com/compromise-evident/what-not/blob/main/rule
 ```
 
 Or grab https://github.com/compromise-evident/what-not/blob/main/rule_30_center_column_million_steps.tar.bz2
+
+<br>
+
+### My progress on rule 30
+
+Because so many have tried what is the smart thing to do, and failed,
+I wanted to try the opposite, so that surely, this is at least unique.
+
+```text
+1. Steps 1,4,5,76,111,649,3276,4605,13175,35273 in base 2 are prime.
+   For example: step 1 = 111 base 2 is a prime number.
+
+2. Steps 6,13,43,3862 in base 10 are prime.
+   For example: step 6 = 1100100001001 base 10 is a prime number.
+
+3. Center column step 0 to step 1,3,9,37,113,149,398,820,866,1301,13820,14160 in base 2 are prime.
+
+4. Center column step 0 to step 1,9,47,72,378,1142 in base 10 are prime.
+```
