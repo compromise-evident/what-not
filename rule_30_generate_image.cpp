@@ -6,8 +6,7 @@ bool color_swap = false;
 
 /*Run it: "apt install g++ geany". Open the .cpp in Geany. Hit F9 once. F5 to run.
 
-IMPORTANT: open the image with GIMP.
-Image: 122-byte header, 1 byte per pixel, no footer.
+IMPORTANT: Open the image with GIMP (122-byte header, 1 byte per pixel, no footer).
 
 Rule 30:
 
