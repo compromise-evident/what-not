@@ -261,17 +261,15 @@ Or grab https://github.com/compromise-evident/what-not/blob/main/rule_30_center_
 ### My progress on rule 30
 
 ```text
-1. Steps 1,4,5,76,111,649,3276,4605,13175,35273 in base 2 are prime.
-   For example: step 1 = 111 base 2 is a prime number.
-   And if read right-to-left, steps 1,2,23,25,26,44,78,152,157,544,1799,9394,9557 in base 2 are prime.
-
-2. Steps 6,13,43,3862 in base 10 are prime.
-   For example: step 6 = 1100100001001 base 10 is a prime number.
-   And if read right-to-left, steps 13,273 in base 10 are prime.
-
-3. Center column step 0 to step 1,3,9,37,113,149,398,820,866,1301,13820,14160 in base 2 are prime.
+1. Center column step 0 to step 1,3,9,37,113,149,398,820,866,1301,13820,14160 in base 2 are prime.
    And if read bottom-to-top, step 1,3,5,9,16,35,47,51,64,72,91,174,182,398,433,598,743,11609,19537 to step 0 in base 2 are prime.
 
-4. Center column step 0 to step 1,9,47,72,378,1142 in base 10 are prime.
+2. Center column step 0 to step 1,9,47,72,378,1142 in base 10 are prime.
    And if read bottom-to-top, step 1,13,42,432 to step 0 in base 10 are prime.
+
+3. Steps 1,4,5,76,111,649,3276,4605,13175,35273 in base 2 are prime.
+   And if read right-to-left, steps 1,2,23,25,26,44,78,152,157,544,1799,9394,9557 in base 2 are prime.
+
+4. Steps 6,13,43,3862 in base 10 are prime.
+   And if read right-to-left, steps 13,273 in base 10 are prime.
 ```
