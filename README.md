@@ -266,9 +266,11 @@ I wanted to try the opposite, so that surely, this is at least unique.
 ```text
 1. Steps 1,4,5,76,111,649,3276,4605,13175,35273 in base 2 are prime.
    For example: step 1 = 111 base 2 is a prime number.
+   And if read right-to-left, steps 1,2,23,25,26,44,78,152,157,544,1799,9394,9557 in base 2 are prime.
 
 2. Steps 6,13,43,3862 in base 10 are prime.
    For example: step 6 = 1100100001001 base 10 is a prime number.
+   And if read right-to-left, steps 13,273 in base 10 are prime.
 
 3. Center column step 0 to step 1,3,9,37,113,149,398,820,866,1301,13820,14160 in base 2 are prime.
 
