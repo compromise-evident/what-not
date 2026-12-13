@@ -273,6 +273,7 @@ I wanted to try the opposite, so that surely, this is at least unique.
    And if read right-to-left, steps 13,273 in base 10 are prime.
 
 3. Center column step 0 to step 1,3,9,37,113,149,398,820,866,1301,13820,14160 in base 2 are prime.
+   And if read bottom-to-top, step 1,3,5,9,16,35,47,51,64,72,91,174,182,398,433,598,743,11609,19537 to step 0 in base 2 are prime.
 
 4. Center column step 0 to step 1,9,47,72,378,1142 in base 10 are prime.
 ```
