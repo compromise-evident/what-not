@@ -514,7 +514,7 @@ krita                    GUI  Advanced digital art creator.
 lightdm-settings         GUI  Auto-login. Usage: in Control Center, open Login Window, go to Users, type in username in Username field, then restart.
 mate-tweak               GUI  Remove home folder from desktop, disable folders that show up on desktop when USB stick is inserted.
 mtpaint                  GUI  Alternative to the all-mighty inimitable Microsoft Paint of Windows 7. Although not intuitive, it is extremely powerful at file specs.
-openshot-qt              GUI  Video editor. You can export an image sequence from a video (individual frames saved as many images).
+openshot-qt              GUI  Video editor. You can export an image sequence from a video (video frames saved as individual images).
 qasmixer                 GUI  Allows volume-up for headphones on old laptops (set & forget, excellent quality audio.)
 shotwell                 GUI  Image viewer+editor with edit options right on the home of each image.
 
