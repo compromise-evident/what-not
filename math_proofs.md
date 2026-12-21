@@ -50,5 +50,8 @@ Extend the table to 255 for files.
 Infinitely many Wheel factorization on one number line.
 Their interference cycles between helpful and unhelpful,
 where marks are constructive and where they are most apart.
-(I rediscovered this intuition, as it had already been the consensus
-long before me, however, it's so obvious that surely the proof can be quite short).
+
+I rediscovered this intuition, as it had already been the consensus
+long before me, however, it's so obvious that surely the proof can be quite short.
+All you have to do is prove that adding one more wheel,
+never means that suddenly certain gaps are impossible.
