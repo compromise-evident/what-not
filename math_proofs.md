@@ -47,8 +47,9 @@ Extend the table to 255 for files.
 
 ### The case for the infinity of primes who differ by evens 2+
 
-Because a repeating wheel of primes leaves fixed prime gaps along an
-infinite number line, and additional prime sieves periodically drift
-into and out of alignment with those gaps, the gaps themselves should
-never permanently vanish, suggesting why prime pairs separated by any
-even gap would continue showing up.
+Multiple Wheel factorization on the number line.
+Their interference cycles between helpful and unhelpful,
+where marks are constructive and where they are most apart.
+And this never stops.
+(I rediscovered this intuition, as it had already been the consensus
+long before me, however, it's just too obviously true, but I can't prove it).
