@@ -47,11 +47,11 @@ Extend the table to 255 for files.
 
 ### The case for the infinity of primes who differ by evens 2+
 
-Infinitely many Wheel factorization on one number line.
+Apply infinitely many Wheel factorization on the same number line.
 Their interference cycles between helpful and unhelpful,
 where marks are constructive and where they are most apart.
 
 I rediscovered this intuition, as it had already been the consensus
 long before me, however, it's so obvious, that surely the proof can be quite short.
-All you have to do is prove that adding one more wheel,
+All you have to do is prove that applying one more wheel,
 never means that suddenly certain gaps are impossible.
