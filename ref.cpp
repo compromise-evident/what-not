@@ -423,7 +423,9 @@ ________________________________________________________________________________
 #####,.                                                                  .,#####
 ##########*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#########
 
-SEARCH A FOLDER:                       grep -rlFe 'the word' /path
+SEARCH A FOLDER:                       grep -rlFe 'your word' /path
+
+SEARCH A FOLDER'S FILENAMES            find /path -type f -name '*your word*'
 
 SEE IF 2 FOLDERS ARE THE SAME:         diff -rq folder_1 folder_2 >/dev/null && echo same > sameness || echo different > sameness          //Creates file "sameness" containing the word "same" if the folders are the same, or containing the word "different" if the folders are not the same.
 
