@@ -1,7 +1,7 @@
 /*Run it: "apt install g++ geany". Open the .cpp in Geany. Hit F9 once. F5 to run.
 
 Raw unoptimized SHA-256. No lib required.
-To compare, do "sha256sum /your/file" */
+To compare, do in terminal: sha256sum /your/file   */
 
 #include <iostream>
 #include <string>

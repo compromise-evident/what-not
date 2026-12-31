@@ -1,17 +1,25 @@
 /*Run it: "apt install g++ geany". Open the .cpp in Geany. Hit F9 once. F5 to run.
 
-Raw unoptimized SHA. No lib required. */
+Raw unoptimized SHA. No lib required.
+To compare, do in terminal:
+sha256sum /your/file
+sha512sum /your/file
+openssl dgst -sha3-256 /your/file
+openssl dgst -sha3-512 /your/file   */
 
 #include <iostream>
 #include <string>
 int main()
 {	std::string SHA_256_input;
-	std::string SHA_512_input;
-	std::string SHA3_256_input;
-	std::string SHA3_512_input;
 	std::string SHA_256_output;
+	
+	std::string SHA_512_input;
 	std::string SHA_512_output;
+	
+	std::string SHA3_256_input;
 	std::string SHA3_256_output;
+	
+	std::string SHA3_512_input;
 	std::string SHA3_512_output;
 	
 	SHA_256_input = "abc"; //Can be any file too.

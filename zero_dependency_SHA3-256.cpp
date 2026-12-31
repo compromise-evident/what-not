@@ -1,7 +1,7 @@
 /*Run it: "apt install g++ geany". Open the .cpp in Geany. Hit F9 once. F5 to run.
 
 Raw unoptimized SHA3-256. No lib required.
-To compare, do "openssl dgst -sha3-256 /your/file" */
+To compare, do in terminal: openssl dgst -sha3-256 /your/file   */
 
 #include <iostream>
 #include <string>
