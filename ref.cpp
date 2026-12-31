@@ -580,6 +580,6 @@ Devuan, MATE
 apt install amberol g++ geany geany-plugin-automark geany-plugin-spellcheck gparted lightdm-settings mate-tweak shotwell
 If Apple: cut speaker wires to eliminate chime ad, cut keyboard backlight cable, sand F9 & F5, physically swap keyboard keys "fn" and "left Ctrl", then do as root:
     echo "options hid_apple swap_fn_leftctrl=1 fnmode=2" > /etc/modprobe.d/hid_apple.conf
-    sudo update-initramfs -u -k all
+    sudo update-initramfs -u
 
 */
